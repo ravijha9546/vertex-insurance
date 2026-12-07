@@ -1,0 +1,576 @@
+
+/* WATER DAMAGE LANDING PAGE */
+
+.wd {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+.wd-section {
+  padding-block: 80px;
+  scroll-margin-top: 90px;
+}
+
+.wd h1,
+.wd h2,
+.wd h3 {
+  font-weight: 800;
+}
+
+.wd-heading {
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto 42px;
+}
+
+.wd-heading h2 {
+  font-size: clamp(30px, 4vw, 46px);
+  margin: 18px 0;
+}
+
+.wd-heading h2 span {
+  color: #0875db;
+}
+
+.wd-heading p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.wd-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 100px;
+  background: #d9f1ff;
+  color: #075985;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.wd-pill svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* HERO */
+
+.wd-hero {
+  background: linear-gradient(
+    120deg,
+    #e4f3ff,
+    #f0f9ff,
+    #ffffff
+  );
+  overflow: hidden;
+}
+
+.wd-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  gap: 40px;
+}
+
+.wd-hero-content {
+  padding: 65px 0;
+}
+
+.wd-hero h1 {
+  font-size: clamp(38px, 4.5vw, 65px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin: 24px 0;
+  color: #071b3c;
+}
+
+.wd-hero h1 span {
+  color: #0875db;
+}
+
+.wd-hero-content > p {
+  font-size: 19px;
+  line-height: 1.75;
+  color: #475569;
+  margin-bottom: 28px;
+}
+
+.wd-hero-image {
+  position: relative;
+  min-height: 440px;
+  overflow: hidden;
+  border-radius: 80px 0 0 80px;
+}
+
+.wd-image {
+  object-fit: cover;
+}
+
+.wd-image-label {
+  position: absolute;
+  top: 24px;
+  right: 20px;
+  background: #073b78;
+  border: 2px solid white;
+  border-radius: 18px;
+  padding: 15px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 6px 20px #0002;
+}
+
+.wd-image-label strong {
+  display: block;
+  font-size: 16px;
+}
+
+.wd-image-label small {
+  display: block;
+  font-size: 11px;
+  color: #dbeafe;
+}
+
+/* CALL BUTTON */
+
+.wd-call {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 17px 26px;
+  border-radius: 14px;
+  background: linear-gradient(
+    110deg,
+    #22c55e,
+    #15803d
+  );
+  color: #ffffff !important;
+  font-size: 20px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 7px 18px #16a34a25;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.wd-call:hover {
+  transform: translateY(-2px);
+  background: #15803d;
+}
+
+.wd-call svg {
+  flex-shrink: 0;
+}
+
+.wd-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 24px;
+}
+
+.wd-checks span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.wd-checks svg {
+  width: 17px;
+  height: 17px;
+  color: #16a34a;
+}
+
+/* SERVICE HIGHLIGHTS */
+
+.wd-trust {
+  background: #f0f7ff;
+  border-bottom: 1px solid #dbeafe;
+  padding-block: 25px;
+}
+
+.wd-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.wd-trust-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 15px;
+}
+
+.wd-trust-item svg {
+  color: #0875db;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+/* BENEFITS */
+
+.wd-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.wd-benefit-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: #f8fbff;
+  border: 1px solid #dbeafe;
+  border-radius: 18px;
+  padding: 26px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.wd-benefit-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px #0f172a0d;
+}
+
+.wd-card-icon {
+  display: grid;
+  place-items: center;
+  background: #e0f2fe;
+  color: #0875db;
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  flex-shrink: 0;
+}
+
+.wd-benefit-card h3 {
+  font-size: 19px;
+  margin: 0 0 10px;
+  letter-spacing: -0.3px;
+}
+
+.wd-benefit-card p {
+  font-size: 15px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* HOW IT WORKS */
+
+.wd-process {
+  background: linear-gradient(
+    135deg,
+    #edf7ff,
+    #f8fafc
+  );
+}
+
+.wd-process-layout {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.wd-steps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.wd-step {
+  text-align: center;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 28px 20px;
+}
+
+.wd-step-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 65px;
+  height: 65px;
+  margin: 0 auto;
+  background: linear-gradient(
+    135deg,
+    #0ea5e9,
+    #1d4ed8
+  );
+  color: white;
+  border-radius: 18px;
+}
+
+.wd-step-number {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: #16a34a;
+  color: white;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.wd-step h3 {
+  font-size: 18px;
+  margin: 20px 0 10px;
+}
+
+.wd-step p {
+  font-size: 15px;
+  margin: 0;
+}
+
+.wd-center {
+  text-align: center;
+  margin-top: 32px;
+}
+
+/* LEAD FORM */
+
+.wd-form {
+  background: white;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px #0f172a12;
+  overflow: hidden;
+}
+
+.wd-form .form {
+  background: white;
+  color: #0f172a;
+  border: 0;
+  padding: 28px;
+  margin: 0;
+  width: 100%;
+}
+
+.wd-form .form label {
+  color: #334155;
+}
+
+.wd-form input:not([type="checkbox"]),
+.wd-form textarea,
+.wd-form select {
+  background: #f8fafc;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+}
+
+.wd-form .primary {
+  background: linear-gradient(
+    110deg,
+    #22c55e,
+    #15803d
+  );
+  color: white;
+  border: 0;
+  border-radius: 12px;
+}
+
+.wd-form .consent {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.wd-form a {
+  color: #2563eb;
+}
+
+/* FAQ */
+
+.wd-faq-list {
+  max-width: 900px;
+  margin: auto;
+}
+
+.wd-faq details {
+  background: #ffffff;
+  border: 1px solid #dbe4ef;
+  border-radius: 14px;
+  margin-bottom: 14px;
+  padding: 20px 24px;
+  box-shadow: 0 3px 10px #00000005;
+}
+
+.wd-faq summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.wd-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.wd-faq summary span {
+  color: #64748b;
+  font-size: 23px;
+}
+
+.wd-faq details[open] summary span {
+  transform: rotate(180deg);
+}
+
+.wd-faq details p {
+  margin: 18px 0 0;
+  line-height: 1.8;
+}
+
+/* FINAL CTA */
+
+.wd-final {
+  background: linear-gradient(
+    115deg,
+    #0369a1,
+    #0755aa,
+    #102d70
+  );
+  padding: 55px 0;
+  color: white;
+}
+
+.wd-final-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: center;
+  gap: 35px;
+}
+
+.wd-final h2 {
+  color: white;
+  font-size: clamp(30px, 4vw, 45px);
+  margin: 0 0 18px;
+}
+
+.wd-final p {
+  color: #e0f2fe;
+  font-size: 18px;
+  margin: 0;
+}
+
+.wd-final small {
+  display: block;
+  margin-top: 12px;
+  color: #dbeafe;
+  text-align: center;
+}
+
+.wd-final .wd-call {
+  width: 100%;
+  border: 2px solid white;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  .wd-section {
+    padding-block: 55px;
+  }
+
+  .wd-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .wd-hero-content {
+    padding: 45px 0 30px;
+  }
+
+  .wd-hero h1 {
+    font-size: clamp(34px, 9vw, 48px);
+    letter-spacing: -1.3px;
+  }
+
+  .wd-hero-content > p {
+    font-size: 17px;
+  }
+
+  .wd-hero-image {
+    min-height: 260px;
+    border-radius: 22px;
+    margin-bottom: 25px;
+  }
+
+  .wd-image-label {
+    top: 12px;
+    right: 12px;
+    padding: 10px;
+  }
+
+  .wd-image-label strong {
+    font-size: 13px;
+  }
+
+  .wd-call {
+    width: 100%;
+    font-size: 17px;
+    padding: 17px 12px;
+  }
+
+  .wd-checks {
+    gap: 10px;
+  }
+
+  .wd-trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 12px;
+  }
+
+  .wd-trust-item {
+    justify-content: flex-start;
+    font-size: 13px;
+  }
+
+  .wd-benefits-grid,
+  .wd-process-layout,
+  .wd-final-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wd-benefit-card {
+    padding: 24px;
+  }
+
+  .wd-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .wd-heading {
+    margin-bottom: 30px;
+  }
+
+  .wd-heading p {
+    font-size: 16px;
+  }
+
+  .wd-faq details {
+    padding: 18px;
+  }
+
+  .wd-faq summary {
+    font-size: 16px;
+  }
+
+  .wd-final {
+    text-align: center;
+  }
+}
