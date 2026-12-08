@@ -164,10 +164,17 @@ const content: Record<string, CampaignContent> = {
   },
 };
 
+// export function generateStaticParams() {
+//   return campaigns.map((c) => ({
+//     slug: c.slug,
+//   }));
+// }
 export function generateStaticParams() {
-  return campaigns.map((c) => ({
-    slug: c.slug,
-  }));
+  return campaigns
+    .filter((c) => c.slug !== "water-damage")
+    .map((c) => ({
+      slug: c.slug,
+    }));
 }
 
 export default async function Page({
